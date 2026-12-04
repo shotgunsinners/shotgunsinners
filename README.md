@@ -102,8 +102,7 @@ soon...
 </div>
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/7a523cc4be8700620a8049e886e2ab11/558814971d3ffd3a-9c/s1280x1920/f7ca59c6bcdf4ca853aa48e9bad54e89907ee3b2.pnj" width="220">
-</p>
+<img width="100%" height="2048" alt="tumblr_1041ec0f16fab6369000a4d9d8197469_21d0aa57_2048" src="https://github.com/user-attachments/assets/5f13648a-f754-4936-bd5a-7f9d28a21b6b" />
 <div align="center">
 
 ────────── ✶ ──────────
