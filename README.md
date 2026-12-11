@@ -97,13 +97,20 @@ soon...
 
 ﹒﹒﹒﹒﹒ 𓏲 ﹒﹒﹒﹒﹒
 
+<table>
+  <tr>
+    <td>
+      <details>
+        <summary>𓏲﹕⸝⸝ᴛɪᴛʟᴇꜱ/ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</summary>
+   <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> - PonyTown's Kaeya
+   <a href="https://github.com/pt-everypony">pt-everypony</a> - PonyTown's Kaeya
+      </details>
+    </td>
+  </tr>
+</table>
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ttdzb45r62vctnhbne2bkibzeq&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=light)](https://github.com/kittinan/spotify-github-profile)
-</div>
 
-<p align="center">
-<img width="100%" height="2048" alt="tumblr_1041ec0f16fab6369000a4d9d8197469_21d0aa57_2048" src="https://github.com/user-attachments/assets/5f13648a-f754-4936-bd5a-7f9d28a21b6b" />
-<div align="center">
 
 ────────── ✶ ──────────
 
@@ -111,4 +118,3 @@ soon...
 
 ᯓ★ˎˊ˗ thanks for stopping by.
 
-</div>
