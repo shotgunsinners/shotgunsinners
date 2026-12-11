@@ -103,6 +103,7 @@ soon...
       <details>
         <summary>𓏲﹕⸝⸝ᴛɪᴛʟᴇꜱ/ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</summary>
    <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> - PonyTown's Kaeya
+   
    <a href="https://github.com/pt-everypony">pt-everypony</a> - PonyTown's Kaeya
       </details>
     </td>
