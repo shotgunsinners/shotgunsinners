@@ -9,16 +9,15 @@
 ''''''''''''''''''''''''''''''''''''⋆˚꩜｡''''''''''''''''''''''''''''''''''''
 
  
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Metal+Mania&size=45&duration=4000&pause=1000&color=B7B7B7&center=true&vCenter=true&width=435&lines=Welcome" />
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=30&pause=1000&color=0D1A5ACF&center=true&width=435&lines=Welcome!" alt="Typing SVG" /></a>
 
 
 ᯓ★ˎˊ˗ yes, I remade this. again.
 
 ────────── ✶ ──────────
 
-![](https://komarev.com/ghpvc/?username=shotgunsinners&color=lightgrey)
+![](https://komarev.com/ghpvc/?username=shotgunsinners&label=CRYOLINGS&color=1a2a6c&style=for-the-badge)
+
 </div>
 
 <p align="center">
