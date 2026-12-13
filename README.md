@@ -110,10 +110,11 @@ soon...
    <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> - PonyTown's Kaeya
    
    <a href="https://github.com/pt-everypony">pt-everypony</a> - PonyTown's Kaeya
+     
       <a href="https://github.com/pt-fandom">pt-fandom</a> - Kaeya ˶ᵔ ᵕ ᵔ˶
       
-      </details>
-    </td>
+   </details>
+   </td>
   </tr>
 </table>
 
