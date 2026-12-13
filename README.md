@@ -120,7 +120,10 @@ soon...
 
 ────────── ✶ ──────────
 
- ATP my hobby is making sites and profiles I can't stop.
 
-ᯓ★ˎˊ˗ thanks for stopping by.
+
+ <img width="100%" height="100%" alt="Untitled106_20261213032310" src="https://github.com/user-attachments/assets/9aeea290-ea9a-4de1-8df2-3e1d7bfc265b" />
+
+
+
 
