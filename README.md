@@ -28,7 +28,7 @@
     <td>
       <details>
         <summary>𓏲﹕⸝⸝ ᴀʙᴏᴜᴛ</summary>
-     So... how the fuck do I start this. Okay let's go with this, yeah. Hi. I'm Kaeya, or Kae,orrr Adam but you can call me whatever character I'm currently using. I like making OCs, collecting interests like they're shiny rocks, and spending an unreasonable amount of time figuring out what one bracket does on this thing. Some things I enjoy include Marble Hornets, The Mandela Catalogue, South Park, horror in general, games, and a bunch of other stuff that would take forever to list. And I totally don't make themed profiles for each character I love, no,no you got the wrong person. So um yeah I'll link those too soon maybe we'll see idk...if I remember.
+     Hi. I'm Kaeya, or Kae,orrr Adam but you can call me whatever character I'm currently using. I like making cosplays, collecting interests like they're shiny rocks, and spending an unreasonable amount of time figuring out what one bracket does on this thing. Some things I enjoy include Marble Hornets, The Mandela Catalogue, South Park, horror in general, games, and a bunch of other stuff that would take forever to list. 
       </details>
     </td>
     <td>
@@ -45,6 +45,8 @@ I tend to get quiet when I'm uncomfortable or tired. I'll make it clear which on
 I'm AFK pretty often, and I can be offtab. Whispering is usually the best way to get my attention.
 
 I sometimes fall asleep with Pony Town still open. If I'm standing there doing absolutely nothing, there's a chance I'm literally asleep. I'm not ignoring you, I promise.
+
+C+H is very encouraged! I love a cuddle pile around me I feel loved (˶˃ ᗜ ˂˶) Just please don't cover my pony entirely!
       </details>
     </td>
     <td>
@@ -107,10 +109,8 @@ soon...
     <td>
       <details>
         <summary>𓏲﹕⸝⸝ᴛɪᴛʟᴇꜱ/ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ</summary>
-   <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> - PonyTown's Kaeya
-   
-   <a href="https://github.com/pt-everypony">pt-everypony</a> - PonyTown's Kaeya
-     
+   <a href="https://github.com/PonyTown-collective">PonyTown-collective</a> - PT's Kaeya
+   <a href="https://github.com/pt-everypony">pt-everypony</a> - PT's Kaeya
    <a href="https://github.com/pt-fandom">pt-fandom</a> - Kaeya ˶ᵔ ᵕ ᵔ˶
       
    </details>
